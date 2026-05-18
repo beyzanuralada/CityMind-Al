@@ -1,0 +1,122 @@
+[
+  {
+    "district": "Yakutiye",
+    "population": 186000,
+    "green_area_ratio": 12,
+    "traffic_density": 85,
+    "complaint_count": 450,
+    "primary_complaint": "Sosyal alan ve park eksikliği",
+    "student_density": 70,
+    "average_income": 12500,
+    "school_count": 42,
+    "hospital_distance": 1.2
+  },
+  {
+    "district": "Palandöken",
+    "population": 172000,
+    "green_area_ratio": 35,
+    "traffic_density": 40,
+    "complaint_count": 120,
+    "primary_complaint": "Ulaşım saatleri ve durak yetersizliği",
+    "student_density": 40,
+    "average_income": 10800,
+    "school_count": 28,
+    "hospital_distance": 3.5
+  },
+  {
+    "district": "Aziziye",
+    "population": 65000,
+    "green_area_ratio": 25,
+    "traffic_density": 30,
+    "complaint_count": 85,
+    "primary_complaint": "Altyapı ve yol çalışması",
+    "student_density": 20,
+    "average_income": 9200,
+    "school_count": 15,
+    "hospital_distance": 5.8
+  },
+  {
+    "district": "Oltu",
+    "population": 18000,
+    "green_area_ratio": 40,
+    "traffic_density": 20,
+    "complaint_count": 60,
+    "primary_complaint": "Sağlık hizmetleri yetersizliği",
+    "student_density": 15,
+    "average_income": 7800,
+    "school_count": 8,
+    "hospital_distance": 12.5
+  },
+  {
+    "district": "Horasan",
+    "population": 14000,
+    "green_area_ratio": 45,
+    "traffic_density": 15,
+    "complaint_count": 45,
+    "primary_complaint": "Yol ve altyapı eksikliği",
+    "student_density": 10,
+    "average_income": 7200,
+    "school_count": 6,
+    "hospital_distance": 18.0
+  },
+  {
+    "district": "İspir",
+    "population": 12000,
+    "green_area_ratio": 55,
+    "traffic_density": 10,
+    "complaint_count": 30,
+    "primary_complaint": "İnternet ve iletişim altyapısı",
+    "student_density": 8,
+    "average_income": 6800,
+    "school_count": 5,
+    "hospital_distance": 22.0
+  },
+  {
+    "district": "Karayazı",
+    "population": 8000,
+    "green_area_ratio": 60,
+    "traffic_density": 8,
+    "complaint_count": 25,
+    "primary_complaint": "Ulaşım ve yol eksikliği",
+    "student_density": 5,
+    "average_income": 6200,
+    "school_count": 4,
+    "hospital_distance": 35.0
+  },
+  {
+    "district": "Şenkaya",
+    "population": 6500,
+    "green_area_ratio": 65,
+    "traffic_density": 6,
+    "complaint_count": 20,
+    "primary_complaint": "Kış şartlarında ulaşım sorunu",
+    "student_density": 4,
+    "average_income": 5900,
+    "school_count": 3,
+    "hospital_distance": 40.0
+  },
+  {
+    "district": "Tortum",
+    "population": 9000,
+    "green_area_ratio": 50,
+    "traffic_density": 12,
+    "complaint_count": 35,
+    "primary_complaint": "Tarımsal destek eksikliği",
+    "student_density": 6,
+    "average_income": 6500,
+    "school_count": 5,
+    "hospital_distance": 28.0
+  },
+  {
+    "district": "Narman",
+    "population": 7000,
+    "green_area_ratio": 48,
+    "traffic_density": 9,
+    "complaint_count": 22,
+    "primary_complaint": "Altyapı ve kanalizasyon sorunu",
+    "student_density": 5,
+    "average_income": 6100,
+    "school_count": 3,
+    "hospital_distance": 32.0
+  }
+]
